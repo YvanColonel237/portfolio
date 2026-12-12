@@ -1,0 +1,23 @@
+<section id="skills" class="skills">
+  <div class="container">
+    <h2 class="section-title">Mes Compétences</h2>
+    <div class="skills-grid">
+      <div class="skill-category" *ngFor="let category of skillCategories">
+        <h3 class="category-title">{{ category.title }}</h3>
+        <div class="skills-list">
+          <div class="skill-item" *ngFor="let skill of category.skills">
+            <div class="skill-icon">
+              <i [class]="skill.icon"></i>
+            </div>
+            <div class="skill-info">
+              <h4>{{ skill.name }}</h4>
+              <div class="progress-bar">
+                <div class="progress" [style.width.%]="skill.level"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
