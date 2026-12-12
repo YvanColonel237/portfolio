@@ -1,26 +1,71 @@
 <section id="home" class="hero">
   <div class="hero-content">
     <div class="text-content">
-      <h1 class="glitch" data-text="Yvan Darel Owono Mbala">Yvan Darel Owono Mbala</h1>
-      <h2 class="typing-animation">Développeur Full-Stack Java/Angular</h2>
-      <p class="subtitle">Je construis des applications web robustes et scalables</p>
-      <div class="cta-buttons">
-        <a href="#projects" class="btn btn-primary">Voir mes projets</a>
-        <a href="#contact" class="btn btn-secondary">Me contacter</a>
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        <span>Disponible pour de nouveaux projets</span>
       </div>
+      
+      <h1 class="hero-title">Yvan Darel Owono Mbala</h1>
+      
+      <div class="typing-container">
+        <h2 class="typing-text">{{ currentPhrase }}<span class="cursor">|</span></h2>
+      </div>
+      
+      <p class="subtitle">Spécialisé en Java/Spring Boot & Angular | Expert SQL & Outils IA</p>
+      
+      <div class="cta-buttons">
+        <a href="#projects" class="btn btn-primary">
+          <span>Voir mes projets</span>
+          <i class="fas fa-arrow-right"></i>
+        </a>
+        <a href="#contact" class="btn btn-secondary">
+          <span>Me contacter</span>
+        </a>
+      </div>
+      
       <div class="social-links">
-        <a href="https://github.com/YvanColonel237" target="_blank" class="social-icon">
+        <a href="https://github.com/YvanColonel237" target="_blank" class="social-icon" title="GitHub">
           <i class="fab fa-github"></i>
         </a>
-        <a href="https://www.linkedin.com/in/yvan-darel-a9830236a/" target="_blank" class="social-icon">
+        <a href="https://www.linkedin.com/in/yvan-darel-a9830236a" target="_blank" class="social-icon" title="LinkedIn">
           <i class="fab fa-linkedin"></i>
+        </a>
+        <a href="mailto:tonemail@gmail.com" class="social-icon" title="Email">
+          <i class="fas fa-envelope"></i>
         </a>
       </div>
     </div>
+    
     <div class="hero-visual">
       <div class="code-block">
+        <div class="code-header">
+          <div class="code-dots">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+          </div>
+          <span class="code-title">developer.java</span>
+        </div>
         <pre><code>{{codeSnippet}}</code></pre>
       </div>
+      
+      <div class="floating-elements">
+        <div class="float-element element-1">
+          <i class="fab fa-java"></i>
+        </div>
+        <div class="float-element element-2">
+          <i class="fab fa-angular"></i>
+        </div>
+        <div class="float-element element-3">
+          <i class="fas fa-database"></i>
+        </div>
+      </div>
     </div>
+  </div>
+  
+  <div class="scroll-indicator">
+    <span>Défiler vers le bas</span>
+    <i class="fas fa-chevron-down"></i>
   </div>
 </section>
